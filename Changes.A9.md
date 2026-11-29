@@ -1,5 +1,5 @@
 # CONTENT
-==========================================================================
+---
 ## OVERVIEW
 	Features of HPE Alletra MP B10K and Alletra 9000 and Primera and 3PAR PowerShell Toolkit
 	New features in HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit
@@ -21,14 +21,14 @@
 	SSH Verbose reporting
 	AutoLogging
 	Codebase Refactoring
-==============================================================================
+---
 # OVERVIEW
-==============================================================================
+---
 The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit provides storage administrators 
 the convenience of managing HPE Alletra 9000 or HPE Primera or HPE 3PAR Storage Systems from a Microsoft PowerShell environment.
 
 ## New Features in the HPE Toolkit 4.2.0.0
-=======================================
+---
 The following command was added to the toolkit to assist customers in connecting to all array types.
 
 Import-HPESANCertificate : 
@@ -75,14 +75,14 @@ It can be used in the following ways:
 - Windows 11/10
 
 ## Supported Storage Platforms
------------------------------------------------------------------------------------------------
+---
 - HPE Alletra MP B10000
 - HPE Alletra 9000 
 - HPE Primera 630, 650, and 670 series
 - HPE 3PAR Storage 7000, 9000, 8000, and 20000 series
 
 ### Establish Secure Shell connections
------------------------------------------------------------------------------------------------
+---
 To Establish Secure Shell connections you must have either of the following software installed:
 � Open source POSH SSH Module
 
@@ -120,9 +120,9 @@ The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit Cmdlets for startin
 	Get-A9Wsapi
 	Set-A9Wsapi
 	
-========================================================================================================================
-# INSTALLING HPE Alletra 9000 AND Primera AND 3PAR POWERSHELL TOOLKIT 4.0.0 from GitHub or My HPE Software License Page
-========================================================================================================================
+---
+# INSTALLING HPE Alletra 9000 AND Primera AND 3PAR POWERSHELL TOOLKIT 4.2.0 from GitHub or My HPE Software License Page
+---
 The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit is provided as a zipped package. 
 1. Unzip the package and copy the folder HPEStoragePowerShellToolkit to any location: 
    Ex: C:\Home\Projects\HPEStoragePowerShellToolkit
