@@ -170,21 +170,21 @@ To run cmdlets using sessions, follow the below steps:
 
 ## Changes from the HPEStorage Toolkit version 4.0.0 to 4.2.0
 You will find that Almost all commands have been altered in some form to conform to PowerShell Best practices as well as to limit command sprawl which makes the toolkit more consumable and easier to use for new users.
-Thes changes fall into a number of categories.
-	1. Commands that are completely covered by the API based version of the same command. In these cases the CLI version of the command has been removed.
-	2. Commands that perform simple functions that are better combined in a single 'Set' type command. In this case the combined command replaces the many seperate commands. 
-	3. Command only works agains a specific platform that is not use. If you connect to a Alletra 9000 series, you don't need access to the 3Par Only File Persona commands. These commands will appear only if you connect to a 3Par type array
-	4. Many commands dont follow standard naming process. The command names were normalized.
-	5. In very common commands, descriptors have been added to make the object returned more human readable, i.e. ProvisioningType = 2 means little, so an added field ProvisioningTypeDescriptoin is added with human readable words like 'Thin Provisioned and Deduplicated'
-	6. In All commands, the DryRun option has been removed as the SSH type operation does not lend itself towards the interactive sessions that a Dry Run requires.
-	7. In All Commands, the term VV (Virtual Volume) has simply been replace with the noun Volume as it is far easier for new users to decipher, and matches other platforms.
-	8. In All commands, single letter non-descriptive parameters such as -d to mean seconds, has been replaced with a more proper descriptive parameter name like -Interval
-	9. In All commands, the parameter Volume will refer to the VolumeName, and VolumeId will require a Volume Id. We will not user parameters like VV | VV_ID | VVName | VVId. 
-	10. Long running commands such as get-A9Event will now include status bars to warn the user of the expected longer timeframe.
-	11. In many commands that return proper objects, there are parameters that are only used for filtering. That filtering type of operation if more easily done from the powershell command line and for simplicity those unneeded parameters have been removed.
-	12. Some feature have been depreciated on all platforms, those commands have been removed.
-	13. Support for NQN (NVMe Qualified Names) has been added to support NVMe connections. 
-	14. To all RestAPI based commands, a new parameter called 'ShowAPI' has been added that shows what restAPI call WOULD be called instead of actually making the call. 
+These changes fall into a number of categories.
+1. Commands that are completely covered by the API based version of the same command. In these cases the CLI version of the command has been removed.
+2. Commands that perform simple functions that are better combined in a single 'Set' type command. In this case the combined command replaces the many seperate commands. 
+3. Command only works agains a specific platform that is not use. If you connect to a Alletra 9000 series, you don't need access to the 3Par Only File Persona commands. These commands will appear only if you connect to a 3Par type array
+4. Many commands dont follow standard naming process. The command names were normalized.
+5. In very common commands, descriptors have been added to make the object returned more human readable, i.e. ProvisioningType = 2 means little, so an added field ProvisioningTypeDescriptoin is added with human readable words like 'Thin Provisioned and Deduplicated'
+6. In All commands, the DryRun option has been removed as the SSH type operation does not lend itself towards the interactive sessions that a Dry Run requires.
+7. In All Commands, the term VV (Virtual Volume) has simply been replace with the noun Volume as it is far easier for new users to decipher, and matches other platforms.
+8. In All commands, single letter non-descriptive parameters such as -d to mean seconds, has been replaced with a more proper descriptive parameter name like -Interval
+9. In All commands, the parameter Volume will refer to the VolumeName, and VolumeId will require a Volume Id. We will not user parameters like VV | VV_ID | VVName | VVId. 
+10. Long running commands such as get-A9Event will now include status bars to warn the user of the expected longer timeframe.
+11. In many commands that return proper objects, there are parameters that are only used for filtering. That filtering type of operation if more easily done from the powershell command line and for simplicity those unneeded parameters have been removed.
+12. Some feature have been depreciated on all platforms, those commands have been removed.
+13. Support for NQN (NVMe Qualified Names) has been added to support NVMe connections. 
+14. To all RestAPI based commands, a new parameter called 'ShowAPI' has been added that shows what restAPI call WOULD be called instead of actually making the call. 
 	
 Below are the specfic commands
 - New-A9Host_CLI,						--> 	New-A9Host
