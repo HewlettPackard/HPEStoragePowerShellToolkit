@@ -127,8 +127,7 @@ The HPE Storage PowerShell Toolkit is provided as a zipped package.
 
 	- HPEStoragePowerShellToolkit contains one PowerShell Data file (HPEStoragePowerShellToolkit.psd1):
    	
-	NOTE: PSD1 file is used as the file extension for PowerShell Modules Manifests files and it 
-	stores all module manifests. While importing the HPEStoragePowerShellToolkit.psd1, it imports all PowerShell modules into the Host.
+	>**NOTE:** PSD1 file is used as the file extension for PowerShell Modules Manifests files and it stores all module manifests. While importing the HPEStoragePowerShellToolkit.psd1, it imports all PowerShell modules into the Host.
 
 	- To import the PowerShell Data file, execute the command:
 	  Ex: PS C:\Home\PSToolkit\HPEAlletra9000AndPrimeraAnd3PARPowerShellToolkit> Import-Module .\HPEStorage.psd1 (Press Enter)
