@@ -1,23 +1,23 @@
 ===============================================================================================
-								CONTENT
+# CONTENT
 ===============================================================================================
-OVERVIEW
+## OVERVIEW
 	Features of HPE Alletra MP B10K and Alletra 9000 and Primera and 3PAR PowerShell Toolkit
 	New features in HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit
 	Supported Host Operating Systems
 	Supported Storage Platforms
 	
-PRE-REQUISITES FOR HPE Alletra 9000 AND Primera AND 3PAR POWERSHELL TOOLKIT
+## PRE-REQUISITES FOR HPE Alletra 9000 AND Primera AND 3PAR POWERSHELL TOOLKIT
 	Establish Secure Shell connections
 	Recommendations for Installation of POSH SSH Module
 	Starting and Configuring the WSAPI server
 	
-INSTALLING HPE Alletra 9000 AND Primera AND 3PAR POWERSHELL TOOLKIT 4.0.0.0
+## INSTALLING HPE Alletra 9000 AND Primera AND 3PAR POWERSHELL TOOLKIT 4.0.0.0
 
-POWERSHELL CMDLETS HELP
+## POWERSHELL CMDLETS HELP
 	Connection Management cmdlets
 	Session Management
-Major Command Changes
+## Major Command Changes
 	List of changes from 4.0.0 to 4.2.0
 	SSH Verbose reporting
 	AutoLogging
@@ -25,7 +25,7 @@ Major Command Changes
 ===============================================================================================
 
 ===============================================================================================
-	OVERVIEW
+# OVERVIEW
 ===============================================================================================
 The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit provides storage administrators 
 the convenience of managing HPE Alletra 9000 or HPE Primera or HPE 3PAR Storage Systems from a Microsoft PowerShell environment.
