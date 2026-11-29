@@ -28,12 +28,11 @@ the convenience of managing HPE Alletra 9000 or HPE Primera or HPE 3PAR Storage 
 ## New Features in the HPE Toolkit 4.2.0.0
 The following command was added to the toolkit to assist customers in connecting to all array types.
 
-Import-HPESANCertificate : 
-        This command allows you to download the arrays Certificate to the local certificate store to allow SSH and HTTPS connectivity. 
-        The PowerShell window must be an adminstrative window as adding a certificate to the local store requires this authority. This only needs to be done once
-        and your array connection commands will continue to use the localled saved certificate to connect.
-                PS:> import-hpesanCertificate -ArrayNameOrIPAddress 192.168.20.19 
-
+### Import-HPESANCertificate : 
+This command allows you to download the arrays Certificate to the local certificate store to allow SSH and HTTPS connectivity. 
+The PowerShell window must be an adminstrative window as adding a certificate to the local store requires this authority. This only needs to be done once and your array connection commands will continue to use the localaly saved certificate to connect.
+```PS:> import-hpesanCertificate -ArrayNameOrIPAddress 192.168.20.19 
+```
 The number of commands has been reduced as commands have been combined, as well as obsolete commands have been removed from arrays that don't support them. 
 Please see the detailed list of all changes later in this document under "Detailed List of Changes"
 
@@ -57,7 +56,7 @@ It can be used in the following ways:
   		client access to web services at specified HTTPS locations. Clients communicate with the WSAPI server using HTTPS methods and data structures represented with JSON.
 	-The output of the cmdlets is returned as PowerShell objects. This output can be piped to other PowerShell cmdlets for search.
 
-## New features in HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit 4.0.0
+## New features in HPE Storage PowerShell Toolkit 4.0.0
 - PowerShell Core 5.x and PowerShell 7 (recommended) support for CLI and WSAPI connections
 - Support for HPE Alletra MP B10K OS 9.3.0 with CLI and WSAPI based cmdlets
 - Support for HPE Alletra 9000 OS 9.3.0 with CLI and WSAPI based cmdlets
@@ -119,37 +118,41 @@ The HPE Storage PowerShell Toolkit is provided as a zipped package.
 4. Open an interactive PowerShell console.
 
 5. Go to the location where the HPEStoragePowerShellToolkit is saved in Step 1.
-   PS C :> cd "C:\Home\PSToolkit\HPEStoragePowerShellToolkit (Press Enter)
-   PS C:\Home\PSToolkit\HPEStoragePowerShellToolkit>
+   PS:> C :> cd "C:\Home\PSToolkit\HPEStoragePowerShellToolkit (Press Enter)
+   PS:> C:\Home\PSToolkit\HPEStoragePowerShellToolkit>
 
 6. Import all the Toolkit PowerShell modules into the supported Windows host. 
    Follow the steps:
-
 	- HPEStoragePowerShellToolkit contains one PowerShell Data file (HPEStoragePowerShellToolkit.psd1):
-   	
 	>**NOTE:** PSD1 file is used as the file extension for PowerShell Modules Manifests files and it stores all module manifests. While importing the HPEStoragePowerShellToolkit.psd1, it imports all PowerShell modules into the Host.
-
-	- To import the PowerShell Data file, execute the command:
-	  Ex: PS C:\Home\PSToolkit\HPEAlletra9000AndPrimeraAnd3PARPowerShellToolkit> Import-Module .\HPEStorage.psd1 (Press Enter)
+To import the PowerShell Data file, execute the command:
+```
+PS:> C:\Home\PSToolkit\HPEAlletra9000AndPrimeraAnd3PARPowerShellToolkit> Import-Module .\HPEStorage.psd1 (Press Enter)
+```
 # POWERSHELL CMDLETS HELP
 To get the list of cmdlets offered by HPE Storage PowerShell Toolkit, 
 run the below cmdlet:
-	PS C:\> Get-Command -module HPEStorage 
-
+```
+PS C:\> Get-Command -module HPEStorage 
+```
 These commands will show you the commands available for each of the connection types. Using the Connection command in the base Module will attempt both a CLI and API connection at the same time. If the API connectivity is not enabled, and the connection attempt fails, the module containing those API based commands will not be loaded. Likewise If the CLI SSH module is unavailabe or the CLI connection is denied, the CLI based module will not be loaded. 
 
 To get cmdlet specific help, run the cmdlet:
-	PS C:\> Get-Help <cmdlet name>	
-
+```
+PS C:\> Get-Help <cmdlet name>	
+```
 To get cmdlet specific help using the -example option, run the cmdlet:
-	PS C:\> Get-Help <cmdlet name> -examples
-	
+```
+PS C:\> Get-Help <cmdlet name> -examples
+```	
 To get cmdlet specific detailed help using the -detailed option, run the cmdlet:
-	PS C:\> Get-Help <cmdlet name> -detailed
-
+```
+PS C:\> Get-Help <cmdlet name> -detailed
+```
 To get cmdlet specific help using the �full option, run the cmdlet:
-	PS C:\> Get-Help <cmdlet name> -full
-
+```
+PS C:\> Get-Help <cmdlet name> -full
+```
 ## Connection Management cmdlets
 - Connect-HPESan :- Builds a SAN connection object and if the array type is Alletra9K or Alletra MP B10K based, will attempt both a SSH and API type connection
 
