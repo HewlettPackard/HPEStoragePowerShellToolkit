@@ -106,8 +106,8 @@ The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit Cmdlets for startin
 - Start-A9Wsapi
 - Get-A9Wsapi
 - Set-A9Wsapi
-# INSTALLING HPE Alletra 9000 AND Primera AND 3PAR POWERSHELL TOOLKIT 4.2.0 from GitHub or My HPE Software License Page
-The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit is provided as a zipped package. 
+# INSTALLING HPE STORAGE POWERSHELL TOOLKIT 4.2.0 from GitHub or My HPE Software License Page
+The HPE Storage PowerShell Toolkit is provided as a zipped package. 
 1. Unzip the package and copy the folder HPEStoragePowerShellToolkit to any location: 
    Ex: C:\Home\Projects\HPEStoragePowerShellToolkit
 
@@ -119,8 +119,8 @@ The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit is provided as a zi
 
 4. Open an interactive PowerShell console.
 
-5. Go to the location where �HPEStoragePowerShellToolkit� is saved in Step 1.
-   PS C :> cd "C:\Home\PSToolkit\HPEStoragePowerShellToolkit� (Press Enter)
+5. Go to the location where the HPEStoragePowerShellToolkit is saved in Step 1.
+   PS C :> cd "C:\Home\PSToolkit\HPEStoragePowerShellToolkit (Press Enter)
    PS C:\Home\PSToolkit\HPEStoragePowerShellToolkit>
 
 6. Import all the Toolkit PowerShell modules into the supported Windows host. 
