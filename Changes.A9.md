@@ -98,7 +98,7 @@ The WSAPI server does not start automatically. Using the CLI, enter start-wsapi 
 ### Configuring the WSAPI server
 To configure WSAPI, enter setwsapi in the CLI.
 
-**Note:** The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit also provides cmdlets for starting and configuring the WSAPI server. So users have a choice to start and configure the WSAPI server either from CLI or from PowerShell Toolkit.
+>**Note:** The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit also provides cmdlets for starting and configuring the WSAPI server. So users have a choice to start and configure the WSAPI server either from CLI or from PowerShell Toolkit.
 
 The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit Cmdlets for starting and configuring the WSAPI server:
 - Stop-A9Wsapi
@@ -160,11 +160,11 @@ To run cmdlets using sessions, follow the below steps:
 
 1. Running these connection commands will create a global variable for the connected session, All further commands will use this session
    
-2. Run the cmdlets as follows
-   Example:-
-   PS:> Connect-HPESAN -ArrayNameOrIPAddress '1.2.3.4' -credential (get-Credential) -ArrayType Alletra9000
-
-   PS:> Get-A9Version 
+2. Run the cmdlets as follows example.
+```
+PS:> Connect-HPESAN -ArrayNameOrIPAddress '1.2.3.4' -credential (get-Credential) -ArrayType Alletra9000
+PS:> Get-A9Version 
+```	
 
 ## Changes from the HPEStorage Toolkit version 4.0.0 to 4.2.0
 You will find that Almost all commands have been altered in some form to conform to PowerShell Best practices as well as to limit command sprawl which makes the toolkit more consumable and easier to use for new users.
