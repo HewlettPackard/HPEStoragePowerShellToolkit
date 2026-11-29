@@ -1,6 +1,6 @@
-===============================================================================================
+==========================================================================
 # CONTENT
-===============================================================================================
+==========================================================================
 ## OVERVIEW
 	Features of HPE Alletra MP B10K and Alletra 9000 and Primera and 3PAR PowerShell Toolkit
 	New features in HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit
@@ -22,15 +22,15 @@
 	SSH Verbose reporting
 	AutoLogging
 	Codebase Refactoring
-===============================================================================================
+==============================================================================
 
-===============================================================================================
+==============================================================================
 # OVERVIEW
-===============================================================================================
+==============================================================================
 The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit provides storage administrators 
 the convenience of managing HPE Alletra 9000 or HPE Primera or HPE 3PAR Storage Systems from a Microsoft PowerShell environment.
 
-New Features in the HPE Toolkit 4.2.0.0
+## New Features in the HPE Toolkit 4.2.0.0
 =======================================
 The following command was added to the toolkit to assist customers in connecting to all array types.
 
@@ -43,7 +43,7 @@ Import-HPESANCertificate :
 The number of commands has been reduced as commands have been combined, as well as obsolete commands have been removed from arrays that don't support them. 
 Please see the detailed list of all changes later in this document under "Detailed List of Changes"
 
-Features of HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit
+## Features of HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit
 -----------------------------------------------------------------------------------------------
 HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit 3.5 works with PowerShell 5.0 or later up However PowerShell 7+ is recommended. 
  
@@ -64,7 +64,7 @@ It can be used in the following ways:
   		client access to web services at specified HTTPS locations. Clients communicate with the WSAPI server using HTTPS methods and data structures represented with JSON.
 	-The output of the cmdlets is returned as PowerShell objects. This output can be piped to other PowerShell cmdlets for search.
 
-New features in HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit 4.0.0
+## New features in HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit 4.0.0
 -----------------------------------------------------------------------------------------------
 � PowerShell Core 5.x and PowerShell 7.z (recommended) support for CLI and WSAPI connections
 � Support for HPE Alletra MP B10K OS 9.3.0 with CLI and WSAPI based cmdlets
@@ -72,23 +72,23 @@ New features in HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit 4.0.0
 � Support for HPE Primera OS 4.3.0 with CLI and WSAPI based cmdlets
 � Support for HPE 3Par OS 3.3.0+ with CLI and WSAPI based cmdlets
 
-Supported Host Operating Systems
+## Supported Host Operating Systems
 -----------------------------------------------------------------------------------------------
 � Windows Server 2025/2022/2019/2016
 � Windows 11/10
 
-Supported Storage Platforms
+## Supported Storage Platforms
 -----------------------------------------------------------------------------------------------
 � HPE Alletra 9000
 � HPE Primera 630, 650, and 670 series
 � HPE 3PAR Storage 7000, 9000, 8000, and 20000 series
 
-Establish Secure Shell connections
+### Establish Secure Shell connections
 -----------------------------------------------------------------------------------------------
 To Establish Secure Shell connections you must have either of the following software installed:
 � Open source POSH SSH Module
 
-Installation of POSH SSH Module
+### Installation of POSH SSH Module
 -----------------------------------------------------------------------------------------------
 POSH SSH module is hosted in GitHub at https://github.com/darkoperator/Posh-SSH and the PSGallery at https://www.powershellgallery.com/packages/Posh-SSH
 All source code for the cmdlets and the module is available there and it is licensed under the BSD 3-Clause License. 
@@ -104,11 +104,11 @@ For more information about using the CLI, see:
 	� HPE Alletra 9000 or HPE Primera or HPE 3PAR Command Line Interface Administrator Guide
 	� HPE Alletra 9000 or HPE Primera or HPE 3PAR Command Line Interface Reference For more information, see http://www.hpe.com/info/storage/docs/
 	  
-Starting the WSAPI server
+### Starting the WSAPI server
 -----------------------------------------------------------------------------------------------
 The WSAPI server does not start automatically. Using the CLI, enter start-wsapi to manually start the WSAPI server.
 
-Configuring the WSAPI server
+### Configuring the WSAPI server
 -----------------------------------------------------------------------------------------------
 To configure WSAPI, enter setwsapi in the CLI.
 
@@ -123,7 +123,7 @@ The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit Cmdlets for startin
 	Set-A9Wsapi
 	
 ========================================================================================================================
-	INSTALLING HPE Alletra 9000 AND Primera AND 3PAR POWERSHELL TOOLKIT 4.0.0 from GitHub or My HPE Software License Page
+# INSTALLING HPE Alletra 9000 AND Primera AND 3PAR POWERSHELL TOOLKIT 4.0.0 from GitHub or My HPE Software License Page
 ========================================================================================================================
 The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit is provided as a zipped package. 
 1. Unzip the package and copy the folder HPEStoragePowerShellToolkit to any location: 
