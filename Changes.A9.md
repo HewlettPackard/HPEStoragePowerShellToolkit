@@ -1,4 +1,3 @@
-==========================================================================
 # CONTENT
 ==========================================================================
 ## OVERVIEW
@@ -22,8 +21,6 @@
 	SSH Verbose reporting
 	AutoLogging
 	Codebase Refactoring
-==============================================================================
-
 ==============================================================================
 # OVERVIEW
 ==============================================================================
@@ -154,7 +151,7 @@ The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit is provided as a zi
 
 
 ===============================================================================================
-	POWERSHELL CMDLETS HELP
+# POWERSHELL CMDLETS HELP
 ===============================================================================================
 
 To get the list of cmdlets offered by HPE Storage PowerShell Toolkit, 
@@ -223,20 +220,20 @@ Thes changes fall into a number of categoriesd.
 	
 
 Below are the specfic commands
-		New-A9Host_CLI,						--> 	New-A9Host
-		Remove-A9Host_CLI,					--> 	Remove-A9Host
-		Remove-A9HostSet_CLI, 				--> 	Remove-A9HostSet
-		Get-A9VVList,						--> 	Get-A9Volume
-		Get-A9VVSet,						--> 	Get-A9VolumeSet
-		New-A9VV_CLI,						--> 	New-A9Volume
-		New-A9VVSet_CLI,					--> 	New-A9VolumeSet
-		Update-A9VVProperties_CLI,			--> 	Set-A9Volume
-		Set-A9Host_CLI,						--> 	Set-A9Host
-		Test-A9CLIObject,					-->		No longer used
-		Get-A9WsAPISession,					--> 	Get-A9CIM
-		Show-A9UnrecognizedTargetsInfo,		--> 	Get-A9vLUN
-		Get-A9EventLog, 					--> 	Get-A9Event
-		Get-A9FCPort,						--> 	Get-A9Port
+- New-A9Host_CLI,						--> 	New-A9Host
+- Remove-A9Host_CLI,					--> 	Remove-A9Host
+- Remove-A9HostSet_CLI, 				--> 	Remove-A9HostSet
+- Get-A9VVList,						--> 	Get-A9Volume
+- Get-A9VVSet,						--> 	Get-A9VolumeSet
+- New-A9VV_CLI,						--> 	New-A9Volume
+- New-A9VVSet_CLI,					--> 	New-A9VolumeSet
+- Update-A9VVProperties_CLI,			--> 	Set-A9Volume
+- Set-A9Host_CLI,						--> 	Set-A9Host
+- Test-A9CLIObject,					-->		No longer used
+- Get-A9WsAPISession,					--> 	Get-A9CIM
+- Show-A9UnrecognizedTargetsInfo,		--> 	Get-A9vLUN
+- Get-A9EventLog, 					--> 	Get-A9Event
+- Get-A9FCPort,						--> 	Get-A9Port
 		Get-A9FCPortToCSV,					--> 	Get-A9Port | ConvertTo-CSV
 		Get-A9Cert							--> 	Get-A9Certificate
 		Approve-A9Disk						--> 	Set-A9PhysicalDisk
