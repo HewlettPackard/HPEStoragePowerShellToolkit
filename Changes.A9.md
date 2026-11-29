@@ -76,7 +76,7 @@ It can be used in the following ways:
 
 ### Establish Secure Shell connections
 To Establish Secure Shell connections you must have either of the following software installed:
-� Open source POSH SSH Module
+- Open source POSH SSH Module
 
 ### Installation of POSH SSH Module
 POSH SSH module is hosted in GitHub at https://github.com/darkoperator/Posh-SSH and the PSGallery at https://www.powershellgallery.com/packages/Posh-SSH
@@ -98,9 +98,7 @@ The WSAPI server does not start automatically. Using the CLI, enter start-wsapi 
 ### Configuring the WSAPI server
 To configure WSAPI, enter setwsapi in the CLI.
 
-[!NOTE] 
-The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit also provides cmdlets for starting and configuring the WSAPI server. 
-So users have a choice to start and configure the WSAPI server either from CLI or from PowerShell Toolkit.
+**Note.** The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit also provides cmdlets for starting and configuring the WSAPI server. So users have a choice to start and configure the WSAPI server either from CLI or from PowerShell Toolkit.
 
 The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit Cmdlets for starting and configuring the WSAPI server:
 - Stop-A9Wsapi
