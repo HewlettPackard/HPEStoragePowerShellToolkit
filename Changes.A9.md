@@ -98,7 +98,7 @@ The WSAPI server does not start automatically. Using the CLI, enter start-wsapi 
 ### Configuring the WSAPI server
 To configure WSAPI, enter setwsapi in the CLI.
 
-**Note.** The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit also provides cmdlets for starting and configuring the WSAPI server. So users have a choice to start and configure the WSAPI server either from CLI or from PowerShell Toolkit.
+**Note:** The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit also provides cmdlets for starting and configuring the WSAPI server. So users have a choice to start and configure the WSAPI server either from CLI or from PowerShell Toolkit.
 
 The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit Cmdlets for starting and configuring the WSAPI server:
 - Stop-A9Wsapi
