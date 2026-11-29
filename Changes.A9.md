@@ -41,7 +41,7 @@ The number of commands has been reduced as commands have been combined, as well 
 Please see the detailed list of all changes later in this document under "Detailed List of Changes"
 
 ## Features of HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit
------------------------------------------------------------------------------------------------
+---
 HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit 3.5 works with PowerShell 5.0 or later up However PowerShell 7+ is recommended. 
  
 It can be used in the following ways:
@@ -62,23 +62,24 @@ It can be used in the following ways:
 	-The output of the cmdlets is returned as PowerShell objects. This output can be piped to other PowerShell cmdlets for search.
 
 ## New features in HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit 4.0.0
------------------------------------------------------------------------------------------------
-� PowerShell Core 5.x and PowerShell 7.z (recommended) support for CLI and WSAPI connections
-� Support for HPE Alletra MP B10K OS 9.3.0 with CLI and WSAPI based cmdlets
-� Support for HPE Alletra 9000 OS 9.3.0 with CLI and WSAPI based cmdlets
-� Support for HPE Primera OS 4.3.0 with CLI and WSAPI based cmdlets
-� Support for HPE 3Par OS 3.3.0+ with CLI and WSAPI based cmdlets
+---
+- PowerShell Core 5.x and PowerShell 7 (recommended) support for CLI and WSAPI connections
+- Support for HPE Alletra MP B10K OS 9.3.0 with CLI and WSAPI based cmdlets
+- Support for HPE Alletra 9000 OS 9.3.0 with CLI and WSAPI based cmdlets
+- Support for HPE Primera OS 4.3.0 with CLI and WSAPI based cmdlets
+- Support for HPE 3Par OS 3.3.0+ with CLI and WSAPI based cmdlets
 
 ## Supported Host Operating Systems
------------------------------------------------------------------------------------------------
-� Windows Server 2025/2022/2019/2016
-� Windows 11/10
+---
+- Windows Server 2025/2022/2019/2016
+- Windows 11/10
 
 ## Supported Storage Platforms
 -----------------------------------------------------------------------------------------------
-� HPE Alletra 9000
-� HPE Primera 630, 650, and 670 series
-� HPE 3PAR Storage 7000, 9000, 8000, and 20000 series
+- HPE Alletra MP B10000
+- HPE Alletra 9000 
+- HPE Primera 630, 650, and 670 series
+- HPE 3PAR Storage 7000, 9000, 8000, and 20000 series
 
 ### Establish Secure Shell connections
 -----------------------------------------------------------------------------------------------
@@ -86,7 +87,7 @@ To Establish Secure Shell connections you must have either of the following soft
 � Open source POSH SSH Module
 
 ### Installation of POSH SSH Module
------------------------------------------------------------------------------------------------
+---
 POSH SSH module is hosted in GitHub at https://github.com/darkoperator/Posh-SSH and the PSGallery at https://www.powershellgallery.com/packages/Posh-SSH
 All source code for the cmdlets and the module is available there and it is licensed under the BSD 3-Clause License. 
 
@@ -94,7 +95,7 @@ Refer to the below link for more details:
 http://www.powershellmagazine.com/2014/07/03/posh-ssh-open-source-ssh-powershell-module/
 
 Starting and Configuring the WSAPI server
------------------------------------------------------------------------------------------------
+---
 WSAPI uses HPE Alletra 9000 or HPE Primera or HPE 3PAR CLI commands to start, configure, and modify the WSAPI server.
 
 For more information about using the CLI, see:
@@ -102,11 +103,11 @@ For more information about using the CLI, see:
 	� HPE Alletra 9000 or HPE Primera or HPE 3PAR Command Line Interface Reference For more information, see http://www.hpe.com/info/storage/docs/
 	  
 ### Starting the WSAPI server
------------------------------------------------------------------------------------------------
+---
 The WSAPI server does not start automatically. Using the CLI, enter start-wsapi to manually start the WSAPI server.
 
 ### Configuring the WSAPI server
------------------------------------------------------------------------------------------------
+---
 To configure WSAPI, enter setwsapi in the CLI.
 
 NOTE:
@@ -149,11 +150,9 @@ The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit is provided as a zi
 	- To import the PowerShell Data file, execute the command:
 	  Ex: PS C:\Home\PSToolkit\HPEAlletra9000AndPrimeraAnd3PARPowerShellToolkit> Import-Module .\HPEStorage.psd1 (Press Enter)
 
-
-===============================================================================================
+---
 # POWERSHELL CMDLETS HELP
-===============================================================================================
-
+---
 To get the list of cmdlets offered by HPE Storage PowerShell Toolkit, 
 run the below cmdlet:
 	PS C:\> Get-Command -module HPEStorage 
