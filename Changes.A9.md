@@ -89,8 +89,8 @@ Starting and Configuring the WSAPI server
 WSAPI uses HPE Alletra 9000 or HPE Primera or HPE 3PAR CLI commands to start, configure, and modify the WSAPI server.
 
 For more information about using the CLI, see:
-	� HPE Alletra 9000 or HPE Primera or HPE 3PAR Command Line Interface Administrator Guide
-	� HPE Alletra 9000 or HPE Primera or HPE 3PAR Command Line Interface Reference For more information, see http://www.hpe.com/info/storage/docs/
+- HPE Alletra 9000 or HPE Primera or HPE 3PAR Command Line Interface Administrator Guide
+- HPE Alletra 9000 or HPE Primera or HPE 3PAR Command Line Interface Reference For more information, see http://www.hpe.com/info/storage/docs/
 	  
 ### Starting the WSAPI server
 The WSAPI server does not start automatically. Using the CLI, enter start-wsapi to manually start the WSAPI server.
