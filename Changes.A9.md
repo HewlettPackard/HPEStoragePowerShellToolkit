@@ -1,5 +1,4 @@
 # CONTENT
----
 ## OVERVIEW
 	Features of HPE Alletra MP B10K and Alletra 9000 and Primera and 3PAR PowerShell Toolkit
 	New features in HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit
@@ -23,12 +22,10 @@
 	Codebase Refactoring
 ---
 # OVERVIEW
----
 The HPE Alletra 9000 and Primera and 3PAR PowerShell Toolkit provides storage administrators 
 the convenience of managing HPE Alletra 9000 or HPE Primera or HPE 3PAR Storage Systems from a Microsoft PowerShell environment.
 
 ## New Features in the HPE Toolkit 4.2.0.0
----
 The following command was added to the toolkit to assist customers in connecting to all array types.
 
 Import-HPESANCertificate : 
